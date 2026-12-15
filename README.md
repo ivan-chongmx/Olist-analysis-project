@@ -21,7 +21,6 @@ To connect use the following details:
 - Host :
 - Port :
 - User
-- Password: `Ming27395943`
 - Database name: `olist`
 
 ## Tables
